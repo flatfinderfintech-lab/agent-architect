@@ -1,0 +1,154 @@
+{
+  "project": "FlatFinder AI Agents",
+  "generated_at": "2026-02-24T01:04:00.701402+00:00",
+  "output_directory": "/home/user/agent-architect/generated-agents",
+  "total_agents": 5,
+  "total_files": 70,
+  "agents": [
+    {
+      "agent_id": "rental-listing-scorer",
+      "agent_name": "Rental Listing Scorer",
+      "service_directory": "/home/user/agent-architect/generated-agents/flatfinder-rental-listing-scorer",
+      "zip_archive": "/home/user/agent-architect/generated-agents/flatfinder-rental-listing-scorer.zip",
+      "files_generated": 14,
+      "file_list": [
+        "package.json",
+        "next.config.js",
+        "tsconfig.json",
+        "tailwind.config.ts",
+        "postcss.config.js",
+        ".env.example",
+        "src/app/page.tsx",
+        "src/app/layout.tsx",
+        "src/app/globals.css",
+        "src/app/api/agent/route.ts",
+        "src/components/RentalListingScorerChat.tsx",
+        "src/lib/anthropic.ts",
+        "agent-config.yml",
+        "README.md"
+      ],
+      "pricing": {
+        "monthly": 19,
+        "yearly": 190
+      },
+      "model": "claude-opus-4-6",
+      "status": "success"
+    },
+    {
+      "agent_id": "affordability-calculator",
+      "agent_name": "Affordability Calculator (Anti-Gatekeeping)",
+      "service_directory": "/home/user/agent-architect/generated-agents/flatfinder-affordability-calculator-anti-gatekeeping",
+      "zip_archive": "/home/user/agent-architect/generated-agents/flatfinder-affordability-calculator-anti-gatekeeping.zip",
+      "files_generated": 14,
+      "file_list": [
+        "package.json",
+        "next.config.js",
+        "tsconfig.json",
+        "tailwind.config.ts",
+        "postcss.config.js",
+        ".env.example",
+        "src/app/page.tsx",
+        "src/app/layout.tsx",
+        "src/app/globals.css",
+        "src/app/api/agent/route.ts",
+        "src/components/AffordabilityCalculatorAntiGatekeepingChat.tsx",
+        "src/lib/anthropic.ts",
+        "agent-config.yml",
+        "README.md"
+      ],
+      "pricing": {
+        "monthly": 15,
+        "yearly": 150
+      },
+      "model": "claude-opus-4-6",
+      "status": "success"
+    },
+    {
+      "agent_id": "red-flag-detector",
+      "agent_name": "Red Flag Detector",
+      "service_directory": "/home/user/agent-architect/generated-agents/flatfinder-red-flag-detector",
+      "zip_archive": "/home/user/agent-architect/generated-agents/flatfinder-red-flag-detector.zip",
+      "files_generated": 14,
+      "file_list": [
+        "package.json",
+        "next.config.js",
+        "tsconfig.json",
+        "tailwind.config.ts",
+        "postcss.config.js",
+        ".env.example",
+        "src/app/page.tsx",
+        "src/app/layout.tsx",
+        "src/app/globals.css",
+        "src/app/api/agent/route.ts",
+        "src/components/RedFlagDetectorChat.tsx",
+        "src/lib/anthropic.ts",
+        "agent-config.yml",
+        "README.md"
+      ],
+      "pricing": {
+        "monthly": 12,
+        "yearly": 120
+      },
+      "model": "claude-opus-4-6",
+      "status": "success"
+    },
+    {
+      "agent_id": "location-analyzer",
+      "agent_name": "Location Analyzer",
+      "service_directory": "/home/user/agent-architect/generated-agents/flatfinder-location-analyzer",
+      "zip_archive": "/home/user/agent-architect/generated-agents/flatfinder-location-analyzer.zip",
+      "files_generated": 14,
+      "file_list": [
+        "package.json",
+        "next.config.js",
+        "tsconfig.json",
+        "tailwind.config.ts",
+        "postcss.config.js",
+        ".env.example",
+        "src/app/page.tsx",
+        "src/app/layout.tsx",
+        "src/app/globals.css",
+        "src/app/api/agent/route.ts",
+        "src/components/LocationAnalyzerChat.tsx",
+        "src/lib/anthropic.ts",
+        "agent-config.yml",
+        "README.md"
+      ],
+      "pricing": {
+        "monthly": 17,
+        "yearly": 170
+      },
+      "model": "claude-opus-4-6",
+      "status": "success"
+    },
+    {
+      "agent_id": "lease-analyzer",
+      "agent_name": "Lease Analyzer",
+      "service_directory": "/home/user/agent-architect/generated-agents/flatfinder-lease-analyzer",
+      "zip_archive": "/home/user/agent-architect/generated-agents/flatfinder-lease-analyzer.zip",
+      "files_generated": 14,
+      "file_list": [
+        "package.json",
+        "next.config.js",
+        "tsconfig.json",
+        "tailwind.config.ts",
+        "postcss.config.js",
+        ".env.example",
+        "src/app/page.tsx",
+        "src/app/layout.tsx",
+        "src/app/globals.css",
+        "src/app/api/agent/route.ts",
+        "src/components/LeaseAnalyzerChat.tsx",
+        "src/lib/anthropic.ts",
+        "agent-config.yml",
+        "README.md"
+      ],
+      "pricing": {
+        "monthly": 25,
+        "yearly": 250
+      },
+      "model": "claude-opus-4-6",
+      "status": "success"
+    }
+  ]
+}
